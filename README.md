@@ -119,8 +119,6 @@ make -f Makefile.linux install
 cd ../..
 ```
 
-## Windows
-
 ## Mac OS X
 TODO
 
